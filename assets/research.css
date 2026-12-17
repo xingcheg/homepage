@@ -147,6 +147,7 @@
   .research .page-title { margin-bottom: 14px; }
   .research .lede { max-width: 65ch; color: var(--muted); font-size: 1.1875rem; }
   .research .paper { grid-template-columns: 140px minmax(0, 1fr) auto; }
+  .research .manuscript { display: block; }
   .research .title { overflow-wrap: anywhere; }
   .research .links a { min-height: 32px; display: inline-flex; align-items: center; }
   .research .themes { margin-top: 36px; }
