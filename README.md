@@ -3,7 +3,7 @@
 **Website:** <https://xingcheg.github.io/homepage/>
 
 A static academic website with a biography, research themes, publications,
-teaching, selected talks, group photos, and research code links. Built from the current Google Sites homepage, supplied
+software and apps, teaching, selected talks, group photos, and research code links. Built from the current Google Sites homepage, supplied
 Research and Publications HTML, and the supplied portrait.
 
 ## Update the website
@@ -13,6 +13,8 @@ Research and Publications HTML, and the supplied portrait.
 | `index.html` | Biography, research interests, portrait, group photo gallery, and contact information |
 | `research.html` | Research theme descriptions, diagrams, and related papers |
 | `publications.html` | Publication titles, authors, venues, years, and links |
+| `software.html` | Research software, interactive apps, and demo links |
+| `assets/software.css` | Software & Apps layout and demo previews |
 | `teaching.html` | Graduate and undergraduate courses, semesters, and course links |
 | `talks.html` | Selected talk titles, dates, venues, and slide links |
 | `slides/` | Original PDF slide decks linked from Selected talks |
