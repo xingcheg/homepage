@@ -13,7 +13,7 @@
 .app-intro p { margin: 10px 0 0; max-width: 76ch; font: 400 1.1875rem/1.5 var(--serif); }
 .app-intro p a { display: inline-block; color: var(--accent); text-decoration-color: var(--soft); }
 .app-intro p a:hover { text-decoration-color: currentColor; }
-.app-intro .model-name { white-space: nowrap; }
+.software-entry .model-name { white-space: nowrap; }
 .app-intro .software-credit { margin-top: 14px; color: var(--muted); font: 400 .875rem/1.6 var(--sans); }
 .app-intro .primary-link { flex-shrink: 0; }
 .package-links { display: flex; flex: none; flex-direction: column; align-items: center; gap: 8px; }

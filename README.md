@@ -77,6 +77,7 @@ No analytics or tracking scripts are included.
 - [Original homepage](https://sites.google.com/view/xingche-guo/home)
 - Supplied `research-embed.html` and `publications-embed.html`
 - Supplied portrait and three group photographs, preserved at their original resolution
+- RLHMMDDM previews show the [interactive tour](https://yuanbian.netlify.app/publication/aoas2025/#interactive-demo) and a chart drawn from the 80 simulated trials in the [engagement explorer](https://yuanbian.netlify.app/rlhmmddm/explorer).
 - Profile icons from [GitHub](https://brand.github.com/foundations/logo), [UConn Statistics](https://statistics.uconn.edu/wp-content/themes/cornerstone/favicon.ico), and Wikimedia Commons
   ([Google Scholar](https://commons.wikimedia.org/wiki/File:Google_Scholar_logo.svg),
   [ResearchGate](https://commons.wikimedia.org/wiki/File:ResearchGate_icon_SVG.svg),
