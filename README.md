@@ -20,6 +20,7 @@ Research and Publications HTML, and the supplied portrait.
 | `slides/` | Original PDF slide decks linked from Selected talks |
 | `assets/talks.css` | Selected talks layout and mobile styles |
 | `assets/photos/` | Group photographs at their original resolution |
+| `assets/profiles/` | Profile icons for the links below the portrait in `index.html` |
 | `assets/teaching.css` | Teaching layout and featured STAT5095 repository |
 | `assets/site.css` | Shared typography, layout, navigation, and mobile styles |
 | `assets/research.css` and `research.js` | Research layout and accessible tabs |
@@ -76,6 +77,11 @@ No analytics or tracking scripts are included.
 - [Original homepage](https://sites.google.com/view/xingche-guo/home)
 - Supplied `research-embed.html` and `publications-embed.html`
 - Supplied portrait and three group photographs, preserved at their original resolution
+- Profile icons from [GitHub](https://brand.github.com/foundations/logo), [UConn Statistics](https://statistics.uconn.edu/wp-content/themes/cornerstone/favicon.ico), and Wikimedia Commons
+  ([Google Scholar](https://commons.wikimedia.org/wiki/File:Google_Scholar_logo.svg),
+  [ResearchGate](https://commons.wikimedia.org/wiki/File:ResearchGate_icon_SVG.svg),
+  [LinkedIn](https://commons.wikimedia.org/wiki/File:LinkedIn_icon.svg),
+  [ORCID](https://commons.wikimedia.org/wiki/File:ORCID_iD.svg))
 - Seven supplied PDF slide decks, copied unchanged; talk metadata comes from their title pages
 
 The supplied bibliography includes 8 published/forthcoming papers and 5
