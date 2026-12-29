@@ -83,8 +83,7 @@
     padding: 14px 0;
     border-bottom: 1px solid var(--line);
   }
-  .venue { font-size: .875rem; font-weight: 600; color: var(--hue); line-height: 1.35; padding-top: 2px; }
-  .venue abbr { text-decoration: none; }
+  .venue { font-size: .875rem; font-weight: 600; color: var(--hue); line-height: 1.35; padding-top: 2px; text-wrap: balance; }
   .venue .year { display: block; font-weight: 400; color: var(--muted); }
   .paper .title { font-family: var(--serif); font-size: 1.0625rem; line-height: 1.35; margin: 0; }
   .paper .authors { font-size: .875rem; color: var(--muted); margin: 3px 0 0; }
