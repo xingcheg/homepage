@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Software &amp; Apps | Xingche Guo</title>
-  <meta name="description" content="Explore Xingche Guo’s research software and interactive apps. Try the probabilistic reward task in PRT Explorer and watch how STARS-RL models learn from feedback.">
+  <meta name="description" content="Try the probabilistic reward task in PRT Explorer and use the RLHMMDDM R package to study reward learning, task engagement, and response times.">
   <link rel="canonical" href="https://xingcheg.github.io/homepage/software.html">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Software &amp; Apps | Xingche Guo">
-  <meta property="og:description" content="Explore Xingche Guo’s research software and interactive apps. Try the probabilistic reward task in PRT Explorer and watch how STARS-RL models learn from feedback.">
+  <meta property="og:description" content="Try the probabilistic reward task in PRT Explorer and use the RLHMMDDM R package to study reward learning, task engagement, and response times.">
   <meta property="og:url" content="https://xingcheg.github.io/homepage/software.html">
   <meta property="og:image" content="https://xingcheg.github.io/homepage/assets/xingche-guo.jpg">
   <meta property="og:image:alt" content="Xingche Guo at the Shanghai waterfront">
@@ -33,7 +33,7 @@
     <header class="app-intro">
       <div>
         <h2 id="prt-title">PRT Explorer</h2>
-        <p>What happens when one correct response earns a reward more often than another? Try the probabilistic reward task (PRT) and compare how reinforcement learning models explain choices in two anonymized datasets.</p>
+        <p>What happens when one correct response earns a reward more often than another? Try the probabilistic reward task (PRT), then explore reward sensitivity with <a href="https://xingcheg.github.io/PRT-Explorer/semi-rl.html">Semi-RL</a> and task engagement with <a href="https://xingcheg.github.io/PRT-Explorer/rl-hmm.html">RL-HMM</a> in two anonymized datasets.</p>
       </div>
       <a class="primary-link" href="https://xingcheg.github.io/PRT-Explorer/">Open PRT Explorer <span aria-hidden="true">↗</span></a>
     </header>
@@ -58,6 +58,20 @@
         <p>Follow four models through the same 15 trials to see how changes in learning rate and choice strategy affect their predictions.</p>
       </div>
     </div>
+  </article>
+
+  <article class="software-entry" id="rlhmmddm" aria-labelledby="rlhmmddm-title">
+    <header class="app-intro">
+      <div>
+        <h2 id="rlhmmddm-title">RLHMMDDM</h2>
+        <p>Can response times reveal lapses that choices alone miss? This R package fits six reinforcement learning models. One of them, <span class="model-name">RL-HMM-DDM</span>, uses choices and response times to track engagement across trials.</p>
+        <p class="software-credit">Yuan Bian, Xingche Guo, and Yuanjia Wang. <a href="publications.html#joint-decision">The Annals of Applied Statistics (2025)</a></p>
+      </div>
+      <div class="package-links">
+        <a class="primary-link" href="https://yuanbian.netlify.app/rlhmmddm/">Open package site <span aria-hidden="true">↗</span></a>
+        <a class="text-link" href="https://github.com/krisyuanbian/RLHMMDDM" aria-label="GitHub repository for RLHMMDDM"><img src="assets/profiles/github.svg" width="18" height="18" alt="">GitHub</a>
+      </div>
+    </header>
   </article>
 </main>
 <footer class="site-footer">

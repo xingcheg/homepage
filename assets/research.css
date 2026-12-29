@@ -155,7 +155,7 @@
   .research .panel + .panel { margin-top: 48px; }
   @media (max-width: 760px) {
     .research .paper { grid-template-columns: 1fr; }
-    .research .links a { min-height: 36px; }
+    .research .links a { min-height: 36px; padding-inline: min(2.5vw, 11px); }
   }
   @media print {
     .research .themes { display: none !important; }

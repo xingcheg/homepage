@@ -62,7 +62,7 @@
     .paper { padding: 14px 0 18px; }
     .filters { gap: 3px; }
     .filter { font-size: .8125rem; padding: 9px 8px; }
-    .paper-links a { min-height: 36px; }
+    .paper-links a { min-height: 36px; padding-inline: 2.5vw; }
     .results-note { margin-bottom: 24px; }
   }
   @media print {
