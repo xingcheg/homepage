@@ -13,9 +13,10 @@
 .app-intro p { margin: 10px 0 0; max-width: 76ch; font: 400 1.1875rem/1.5 var(--serif); }
 .app-intro p a { display: inline-block; color: var(--accent); text-decoration-color: var(--soft); }
 .app-intro p a:hover { text-decoration-color: currentColor; }
-.software-entry .model-name { white-space: nowrap; }
+.app-intro .model-name { white-space: nowrap; }
 .app-intro .software-credit { margin-top: 14px; color: var(--muted); font: 400 .875rem/1.6 var(--sans); }
 .app-intro .primary-link { flex-shrink: 0; }
+.package-logo { float: right; width: clamp(96px, 13vw, 144px); height: auto; margin: 0 0 12px 24px; }
 .package-links { display: flex; flex: none; flex-direction: column; align-items: center; gap: 8px; }
 .app-demos {
   display: grid;
@@ -42,6 +43,7 @@
   .software-entry { margin-top: 24px; padding-top: 24px; }
   .app-intro { flex-direction: column; align-items: flex-start; gap: 18px; }
   .app-intro h2 { font-size: 1.75rem; }
+  .package-logo { width: clamp(72px, 20vw, 112px); margin: 0 0 8px 14px; }
   .package-links { flex-direction: row; flex-wrap: wrap; gap: 8px 18px; }
   .app-demos { grid-template-columns: 1fr; }
   .app-demos img { margin-bottom: 14px; }
