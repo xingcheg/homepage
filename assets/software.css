@@ -17,37 +17,17 @@
 .app-intro .software-credit { margin-top: 14px; color: var(--muted); font: 400 .875rem/1.6 var(--sans); }
 .app-intro .primary-link { flex-shrink: 0; }
 .package-logo { float: right; width: clamp(96px, 13vw, 144px); height: auto; margin: 0 0 12px 24px; }
-#cmrnn-explorer .package-logo { max-width: min(108px, 18vw); }
+.explorer-logo { max-width: min(108px, 18vw); }
 .package-links { display: flex; flex: none; flex-direction: column; align-items: center; gap: 8px; }
-.app-demos {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 32px;
-  margin-top: 32px;
+@media (min-width: 761px) {
+  .package-links .primary-link { min-width: 13.5rem; justify-content: space-between; }
 }
-.app-demos h3 { margin: 0; font: 600 clamp(1.1875rem, 2.5vw, 1.375rem)/1.3 var(--serif); }
-.app-demos a { display: block; text-decoration: none; }
-.app-demos a:hover { text-decoration: underline; }
-.app-demos img {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 1260 / 684;
-  object-fit: contain;
-  margin-bottom: 18px;
-  border-radius: 6px;
-}
-.app-demos .task-preview { background: #eaf2ec; padding: 0 6%; }
-.app-demos [aria-hidden] { color: var(--accent); font: 500 1rem/1 var(--sans); }
-.app-demos p { margin: 7px 0 0; color: var(--muted); font-size: .9375rem; }
 @media (max-width: 760px) {
   .software-entry { margin-top: 24px; padding-top: 24px; }
   .app-intro { flex-direction: column; align-items: flex-start; gap: 18px; }
   .app-intro h2 { font-size: 1.75rem; }
   .package-logo { width: clamp(72px, 20vw, 112px); margin: 0 0 8px 14px; }
   .package-links { flex-direction: row; flex-wrap: wrap; gap: 8px 14px; }
-  .app-demos { grid-template-columns: 1fr; }
-  .app-demos img { margin-bottom: 14px; }
 }
 @media (max-width: 360px) {
   #cmrnn-title { font-size: 1.5rem; }

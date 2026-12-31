@@ -14,7 +14,7 @@ Research and Publications HTML, and the supplied portrait.
 | `research.html` | Research theme descriptions, diagrams, and related papers |
 | `publications.html` | Publication titles, authors, venues, years, and links |
 | `software.html` | Research software, interactive apps, and demo links |
-| `assets/software.css` | Software & Apps layout and demo previews |
+| `assets/software.css` | Software & Apps layout and logo sizing |
 | `teaching.html` | Graduate and undergraduate courses, semesters, and course links |
 | `talks.html` | Selected talk titles, dates, venues, and slide links |
 | `slides/` | Original PDF slide decks linked from Selected talks |
@@ -77,6 +77,7 @@ No analytics or tracking scripts are included.
 - [Original homepage](https://sites.google.com/view/xingche-guo/home)
 - Supplied `research-embed.html` and `publications-embed.html`
 - Supplied portrait and three group photographs, preserved at their original resolution
+- PRT Explorer icon based on the short-mouth face in the [probabilistic reward task](https://xingcheg.github.io/PRT-Explorer/play.html)
 - [cmRNN Explorer icon](https://github.com/xingcheg/cmRNN-Explorer/blob/main/docs/assets/icon.svg)
 - [RLHMMDDM package logo](https://github.com/krisyuanbian/RLHMMDDM/blob/main/man/figures/logo.png)
 - Profile icons from [GitHub](https://brand.github.com/foundations/logo), [UConn Statistics](https://statistics.uconn.edu/wp-content/themes/cornerstone/favicon.ico), and Wikimedia Commons
