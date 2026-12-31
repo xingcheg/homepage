@@ -17,6 +17,7 @@
 .app-intro .software-credit { margin-top: 14px; color: var(--muted); font: 400 .875rem/1.6 var(--sans); }
 .app-intro .primary-link { flex-shrink: 0; }
 .package-logo { float: right; width: clamp(96px, 13vw, 144px); height: auto; margin: 0 0 12px 24px; }
+#cmrnn-explorer .package-logo { max-width: min(108px, 18vw); }
 .package-links { display: flex; flex: none; flex-direction: column; align-items: center; gap: 8px; }
 .app-demos {
   display: grid;
@@ -47,4 +48,8 @@
   .package-links { flex-direction: row; flex-wrap: wrap; gap: 8px 14px; }
   .app-demos { grid-template-columns: 1fr; }
   .app-demos img { margin-bottom: 14px; }
+}
+@media (max-width: 360px) {
+  #cmrnn-title { font-size: 1.5rem; }
+  #cmrnn-explorer .primary-link { gap: 8px; padding-inline: 11px; }
 }

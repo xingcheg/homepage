@@ -77,6 +77,7 @@ No analytics or tracking scripts are included.
 - [Original homepage](https://sites.google.com/view/xingche-guo/home)
 - Supplied `research-embed.html` and `publications-embed.html`
 - Supplied portrait and three group photographs, preserved at their original resolution
+- [cmRNN Explorer icon](https://github.com/xingcheg/cmRNN-Explorer/blob/main/docs/assets/icon.svg)
 - [RLHMMDDM package logo](https://github.com/krisyuanbian/RLHMMDDM/blob/main/man/figures/logo.png)
 - Profile icons from [GitHub](https://brand.github.com/foundations/logo), [UConn Statistics](https://statistics.uconn.edu/wp-content/themes/cornerstone/favicon.ico), and Wikimedia Commons
   ([Google Scholar](https://commons.wikimedia.org/wiki/File:Google_Scholar_logo.svg),
